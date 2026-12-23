@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio memory - two agents, one Meko datapack</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span> STUDIO MEMORY</div>
+  <div class="sub">Two agents, one Meko datapack. A decision saved by one is honoured by the other.</div>
+</header>
+
+<main>
+  <section class="chat">
+    <div class="agents" role="tablist">
+      <button class="agent active" data-agent="quote">Quote agent</button>
+      <button class="agent" data-agent="print">Print-spec agent</button>
+      <button id="reset" class="ghost" title="Start a new conversation">New session</button>
+    </div>
+    <div id="log" class="log"></div>
+    <form id="form">
+      <textarea id="text" rows="2" placeholder="Ask the studio: what does a full identity cost? or: remember that Gulf menus print on 300gsm matte"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p class="hint" id="health">checking Meko...</p>
+  </section>
+
+  <aside>
+    <div class="panel">
+      <h2>What this turn used</h2>
+      <ul id="used" class="list muted"><li>Nothing yet.</li></ul>
+    </div>
+    <div class="panel">
+      <h2>Memory written</h2>
+      <ul id="wrote" class="list muted"><li>Nothing yet.</li></ul>
+    </div>
+    <div class="panel">
+      <h2>Decision trace</h2>
+      <ol id="trace" class="list trace muted"><li>Nothing yet.</li></ol>
+    </div>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "studio-memory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Two design-studio agents sharing one Meko datapack: a quote agent and a print-spec agent that remember the same decisions.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=22" }
+}
