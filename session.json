@@ -1,0 +1,116 @@
+{
+  "captured_at": "2026-12-23T08:54Z",
+  "meko": "open-source Meko 1.20261215.0, localhost, datapack 'default'",
+  "conversation": "064b4a2a74218e86281c207e1699212b",
+  "turns": [
+    {
+      "agent": "quote",
+      "text": "remember that a full brand identity is 450-600 USD, Arabic-first, print-ready files included",
+      "response": {
+        "answer": "I have no stored decision on that yet. Tell me once and I will keep it: the studio memory is empty for this question.",
+        "used": [],
+        "wrote": "a full brand identity is 450-600 USD, Arabic-first, print-ready files included",
+        "tokens": null
+      }
+    },
+    {
+      "agent": "quote",
+      "text": "What does a full identity cost?",
+      "response": {
+        "answer": "From the studio memory (quoting):\n- a full brand identity is 450-600 USD, Arabic-first, print-ready files included\n\nThis answer comes from what the studio already decided, not from a guess.",
+        "used": [
+          "a full brand identity is 450-600 USD, Arabic-first, print-ready files included"
+        ],
+        "wrote": null,
+        "tokens": null
+      }
+    },
+    {
+      "agent": "print",
+      "text": "remember that Gulf menus print on 300gsm matte with 3mm bleed",
+      "response": {
+        "answer": "From the studio memory (print and production):\n- a full brand identity is 450-600 USD, Arabic-first, print-ready files included\n\nThis answer comes from what the studio already decided, not from a guess.",
+        "used": [
+          "a full brand identity is 450-600 USD, Arabic-first, print-ready files included"
+        ],
+        "wrote": "Gulf menus print on 300gsm matte with 3mm bleed",
+        "tokens": null
+      }
+    },
+    {
+      "agent": "quote",
+      "text": "what paper do we use for Gulf menus?",
+      "response": {
+        "answer": "From the studio memory (quoting):\n- Gulf menus print on 300gsm matte with 3mm bleed\n- a full brand identity is 450-600 USD, Arabic-first, print-ready files included\n\nThis answer comes from what the studio already decided, not from a guess.",
+        "used": [
+          "Gulf menus print on 300gsm matte with 3mm bleed",
+          "a full brand identity is 450-600 USD, Arabic-first, print-ready files included"
+        ],
+        "wrote": null,
+        "tokens": null
+      }
+    }
+  ],
+  "trace": [
+    {
+      "at": "2026-12-23T08:54:09.085Z",
+      "step": "context_search",
+      "detail": "remember that a full brand identity is 450-600 USD, Arabic-first, print-ready files included",
+      "hits": 0
+    },
+    {
+      "at": "2026-12-23T08:54:09.085Z",
+      "step": "retrieval-only",
+      "detail": "quote",
+      "hits": 0
+    },
+    {
+      "at": "2026-12-23T08:54:09.097Z",
+      "step": "memory_add",
+      "detail": "a full brand identity is 450-600 USD, Arabic-first, print-ready files included",
+      "agent": "quote"
+    },
+    {
+      "at": "2026-12-23T08:54:09.152Z",
+      "step": "context_search",
+      "detail": "What does a full identity cost?",
+      "hits": 1
+    },
+    {
+      "at": "2026-12-23T08:54:09.152Z",
+      "step": "retrieval-only",
+      "detail": "quote",
+      "hits": 1
+    },
+    {
+      "at": "2026-12-23T08:54:09.195Z",
+      "step": "context_search",
+      "detail": "remember that Gulf menus print on 300gsm matte with 3mm bleed",
+      "hits": 1
+    },
+    {
+      "at": "2026-12-23T08:54:09.195Z",
+      "step": "retrieval-only",
+      "detail": "print",
+      "hits": 1
+    },
+    {
+      "at": "2026-12-23T08:54:09.207Z",
+      "step": "memory_add",
+      "detail": "Gulf menus print on 300gsm matte with 3mm bleed",
+      "agent": "print"
+    },
+    {
+      "at": "2026-12-23T08:54:09.230Z",
+      "step": "context_search",
+      "detail": "what paper do we use for Gulf menus?",
+      "hits": 2
+    },
+    {
+      "at": "2026-12-23T08:54:09.230Z",
+      "step": "retrieval-only",
+      "detail": "quote",
+      "hits": 2
+    }
+  ]
+}

@@ -28,3 +28,5 @@ aside { display:grid; gap:14px; }
 .muted { color:var(--muted); }
 .trace li { font-size:12.5px; }
 .err { color:#9b1c1c; }
+.notice { margin-top:14px; padding:12px 14px; border:1px solid #e3c98a; background:#fdf6e3; border-radius:10px; font-size:13px; color:#4a4128; }
+.notice code { background:#f2e8cd; padding:1px 4px; border-radius:4px; }

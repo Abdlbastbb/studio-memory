@@ -146,7 +146,7 @@ async function turn({ agent = 'quote', text, conversationId }) {
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 async function serveStatic(pathname, res) {
-  const rel = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
+  const rel = pathname === '/' ? 'app.html' : pathname.replace(/^\/+/, '');
   const file = join(ROOT, normalize(rel).replace(/^(\.\.[/\\])+/, ''));
   try {
     const body = await readFile(file);

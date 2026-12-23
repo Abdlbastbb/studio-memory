@@ -51,11 +51,18 @@ The MCP client (`mcp.js`) speaks JSON-RPC 2.0 to Meko over streamable HTTP and r
 - No hosted demo with a shared key. The repo runs locally against your own datapack, and the video walks through a real run.
 - The free Meko Cloud account used to develop this would not finish provisioning its default datapack (the portal stayed on "Setting up your default datapack..." and `POST /api/v1/datapacks` returned `INTERNAL_ERROR`), so the run in the video and the tests above are against Meko's open-source server, same product, Apache 2.0. The code is unchanged between the two.
 
+## The two pages
+
+- `index.html` - the recorded-run replay that GitHub Pages serves. It loads `session.json`, a real session captured against Meko's open-source server on 23 Dec 2026, and replays it with the same trace. It is labelled as a replay on the page itself.
+- `app.html` - the live app. The server serves it at `/`; it talks to `/api/*` and needs a real Meko datapack behind it.
+
 ## Files
 
 - `server.js` - HTTP server, the two agents, the turn pipeline, the trace
 - `mcp.js` - the Meko MCP client and the reply parser
-- `index.html`, `styles.css`, `app.js` - the page: chat, retrieved memory, written memory, trace
+- `app.html`, `app.js` - the live page: chat, retrieved memory, written memory, trace
+- `index.html`, `replay.js`, `session.json` - the recorded-run replay for Pages
+- `styles.css` - shared styling
 - `engine.test.js` - tests for the MCP parser, the context builder and the agent specs
 
 MIT, see LICENSE.
